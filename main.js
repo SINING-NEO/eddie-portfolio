@@ -1,3 +1,20 @@
+const themeButton = document.querySelector(".theme");
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  localStorage.setItem("theme", theme);
+  const light = theme === "light";
+  themeButton.setAttribute("aria-pressed", light ? "true" : "false");
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", light ? "#f3eee3" : "#070707");
+}
+
+themeButton.setAttribute("aria-pressed", document.documentElement.dataset.theme === "light" ? "true" : "false");
+
+themeButton.addEventListener("click", () => {
+  setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
+});
+
 const menu = document.querySelector(".menu");
 const nav = document.querySelector(".nav");
 

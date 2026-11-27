@@ -6,6 +6,17 @@
   <title>Aung Phone Khant (Edward) — Portfolio 2026</title>
   <meta name="description" content="Portfolio of Aung Phone Khant (Edward), a Year 2 computer engineering student at Singapore Polytechnic. Builder, host, and visual storyteller.">
   <meta name="theme-color" content="#070707">
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var theme = saved === "light" || saved === "dark"
+        ? saved
+        : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "light" ? "#f3eee3" : "#070707");
+    })();
+  </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +36,10 @@
       <a href="#contact">Contact</a>
     </nav>
     <a class="top-mail" href="mailto:aungphonekhant7715@gmail.com">Email</a>
+    <button class="theme" type="button" aria-pressed="false" aria-label="Switch color theme">
+      <span class="when-dark">Dark</span>
+      <span class="when-light">Light</span>
+    </button>
   </header>
 
   <main id="top">
@@ -53,18 +68,11 @@
       </div>
 
       <figure class="portrait">
-        <img src="assets/edward.jpg" width="300" height="840" alt="Edward Aung Phone Khant at Singapore Polytechnic’s 2026 graduation.">
+        <img src="assets/honour-roll.jpg" width="1024" height="532" alt="Edward, circled, with his group. Director’s Honour Roll, Year 1.">
         <span class="stamp stamp-y">GPA 3.99</span>
         <span class="stamp stamp-r">Honour Roll</span>
       </figure>
     </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <p>Python · Machine learning · Docker · Kubernetes · Claude API · Arduino · Cisco · Adobe Suite · Photography · Emcee · Yearbook · </p>
-        <p>Python · Machine learning · Docker · Kubernetes · Claude API · Arduino · Cisco · Adobe Suite · Photography · Emcee · Yearbook · </p>
-      </div>
-    </div>
 
     <section class="proof" aria-label="Highlights">
       <article>
@@ -149,7 +157,7 @@
           <p class="meta">Arduino Uno · ESP32-S3 · LiDAR · ultrasonic · gyro · Dabble</p>
         </article>
 
-        <article class="tile tile-photo span-7" data-cat="leadership">
+        <article class="tile tile-photo span-12" data-cat="leadership">
           <img src="assets/yearbook.jpg" width="1290" height="1478" alt="Yearbook committee presenting the AY2026 EEE yearbook at graduation.">
           <div class="tile-copy">
             <p class="eyebrow">04 · Committee lead</p>
@@ -158,8 +166,8 @@
           </div>
         </article>
 
-        <article class="tile tile-photo span-5" data-cat="leadership">
-          <img src="assets/foc.jpg" width="1100" height="2223" alt="Freshman orientation group photo for House of Thieves, School of EEE, AY26/27.">
+        <article class="tile tile-photo span-12" data-cat="leadership">
+          <img src="assets/foc.jpg" width="2223" height="1100" alt="Freshman orientation group photo for House of Thieves, School of EEE, AY26/27.">
           <div class="tile-copy">
             <p class="eyebrow">05 · EEE Club</p>
             <h3>Freshman orientation</h3>
@@ -176,7 +184,7 @@
           </div>
         </article>
 
-        <article class="tile tile-photo span-6" data-cat="media">
+        <article class="tile tile-photo span-12" data-cat="media">
           <img src="assets/homecoming.jpg" width="1290" height="1045" alt="Emcee team on stage at the EEE 2026 Alumni Homecoming.">
           <div class="tile-copy">
             <p class="eyebrow">07 · SP Comperes</p>
@@ -185,8 +193,8 @@
           </div>
         </article>
 
-        <article class="tile tile-photo span-6" data-cat="media">
-          <img src="assets/creators.jpg" width="1100" height="2223" alt="SP Creators group photo for the Singapore Polytechnic official page.">
+        <article class="tile tile-photo span-12" data-cat="media">
+          <img src="assets/creators.jpg" width="2223" height="1100" alt="SP Creators group photo for the Singapore Polytechnic official page.">
           <div class="tile-copy">
             <p class="eyebrow">08 · @singaporepoly</p>
             <h3>SP Creators</h3>
