@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aung Phone Khant (Edward) — Computer Engineering</title>
-  <meta name="description" content="Terminal portfolio of Aung Phone Khant (Edward), Year 2 Diploma in Computer Engineering at Singapore Polytechnic. ML, cloud, hardware, networking.">
-  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Computer engineering lab console for Aung Phone Khant (Edward), Year 2 Diploma at Singapore Polytechnic. ML, cloud, hardware, networking.">
+  <meta name="theme-color" content="#070b10">
   <script>
     (function () {
       var saved = localStorage.getItem("theme");
@@ -14,59 +14,107 @@
         : (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
       document.documentElement.setAttribute("data-theme", theme);
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute("content", theme === "light" ? "#f4f1ea" : "#0b0d10");
+      if (meta) meta.setAttribute("content", theme === "light" ? "#e8eef4" : "#070b10");
     })();
   </script>
-  <link rel="icon" href="assets/favicon.svg?v=ew" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=ew2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip" href="#cmd">Skip to command</a>
 
-  <div class="desk">
-    <header class="chrome">
-      <div class="traffic" aria-hidden="true">
-        <span></span><span></span><span></span>
+  <div class="lab">
+    <aside class="rack" aria-label="System modules">
+      <div class="brand-block">
+        <p class="mark">EW<span>26</span></p>
+        <p class="mark-sub">COMPUTER ENGINEERING</p>
       </div>
-      <p class="title">ew — computer engineering</p>
-      <div class="chrome-actions">
-        <a class="chrome-link" href="v1/">v1</a>
+
+      <p class="rack-label">MODULES</p>
+      <nav class="mod-list">
+        <button type="button" data-run="about" class="mod is-live">
+          <span class="led"></span>
+          <span>about.sys</span>
+        </button>
+        <button type="button" data-run="projects" class="mod">
+          <span class="led"></span>
+          <span>projects/</span>
+        </button>
+        <button type="button" data-run="stack" class="mod">
+          <span class="led"></span>
+          <span>stack.cfg</span>
+        </button>
+        <button type="button" data-run="path" class="mod">
+          <span class="led"></span>
+          <span>path.log</span>
+        </button>
+        <button type="button" data-run="media" class="mod">
+          <span class="led"></span>
+          <span>media.bin</span>
+        </button>
+        <button type="button" data-run="proof" class="mod">
+          <span class="led"></span>
+          <span>proof.hex</span>
+        </button>
+        <button type="button" data-run="contact" class="mod">
+          <span class="led"></span>
+          <span>contact.io</span>
+        </button>
+      </nav>
+
+      <div class="rack-meta">
+        <p><span>HOST</span> sp-ce</p>
+        <p><span>USER</span> ew</p>
+        <p><span>GPA</span> 3.99</p>
+        <p><span>STAT</span> honour-roll</p>
+      </div>
+
+      <div class="rack-foot">
+        <a href="v1/">archive://v1</a>
         <button class="theme" type="button" aria-pressed="false" aria-label="Switch color theme">
           <span class="when-dark">dark</span>
           <span class="when-light">light</span>
         </button>
       </div>
-    </header>
+    </aside>
 
-    <main class="term" aria-label="Portfolio terminal">
-      <div id="out" class="out" role="log" aria-live="polite" aria-relevant="additions" aria-atomic="false"></div>
+    <div class="workspace">
+      <header class="chrome">
+        <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="title">serial://ew@sp-ce — diploma/computer-engineering</p>
+        <p class="baud" aria-hidden="true">115200 8N1</p>
+      </header>
 
-      <form class="prompt-row" id="prompt-form" autocomplete="off">
-        <label class="prompt-label" for="cmd">
-          <span class="user">ew</span><span class="at">@</span><span class="host">sp-ce</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
-        </label>
-        <input id="cmd" name="cmd" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Terminal command" enterkeyhint="go">
-      </form>
-    </main>
+      <main class="term" aria-label="Engineering console">
+        <div id="out" class="out" role="log" aria-live="polite" aria-relevant="additions" aria-atomic="false"></div>
 
-    <nav class="chips" aria-label="Quick commands">
-      <button type="button" data-run="help">help</button>
-      <button type="button" data-run="about">about</button>
-      <button type="button" data-run="projects">projects</button>
-      <button type="button" data-run="stack">stack</button>
-      <button type="button" data-run="media">media</button>
-      <button type="button" data-run="contact">contact</button>
-      <button type="button" data-run="clear">clear</button>
-    </nav>
+        <form class="prompt-row" id="prompt-form" autocomplete="off">
+          <label class="prompt-label" for="cmd">
+            <span class="user">ew</span><span class="at">@</span><span class="host">sp-ce</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
+          </label>
+          <input id="cmd" name="cmd" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Console command" enterkeyhint="go">
+          <button class="go" type="submit" aria-label="Run command">run</button>
+        </form>
+      </main>
 
-    <footer class="status">
-      <span>Diploma · SP · Year 2</span>
-      <span>GPA 3.99 · Honour Roll</span>
-      <span>type <button type="button" class="inline-cmd" data-run="help">help</button></span>
-    </footer>
+      <nav class="chips" aria-label="Quick commands">
+        <button type="button" data-run="help">help</button>
+        <button type="button" data-run="projects">projects</button>
+        <button type="button" data-run="open lantern">open lantern</button>
+        <button type="button" data-run="stack">stack</button>
+        <button type="button" data-run="contact">contact</button>
+        <button type="button" data-run="clear">clear</button>
+      </nav>
+
+      <footer class="status">
+        <span class="reg">SP · Y2 · CE</span>
+        <span class="reg">InnovateDash · runner-up</span>
+        <span class="reg">ready — type <button type="button" class="inline-cmd" data-run="help">help</button></span>
+      </footer>
+    </div>
   </div>
 
   <noscript>
@@ -75,18 +123,17 @@
       <p>Year 2 Diploma in Computer Engineering, Singapore Polytechnic. GPA 3.99 · Director’s Honour Roll.</p>
       <h2>Projects</h2>
       <ul>
-        <li>Lantern SCS — Dell InnovateDash first runner-up (Claude API, Supabase, Docker, Kubernetes)</li>
+        <li>Lantern SCS — Dell InnovateDash first runner-up</li>
         <li>Phishing URL classification — Cloud Run</li>
         <li>Autonomous rescue vehicle — Arduino, ESP32-S3, LiDAR</li>
         <li>Enterprise network — Cisco OSPF / HSRP</li>
         <li>Nebula X — MRT platform doors ML</li>
       </ul>
-      <h2>Contact</h2>
-      <p><a href="mailto:aungphonekhant7715@gmail.com">aungphonekhant7715@gmail.com</a> · <a href="tel:+6583986360">+65 8398 6360</a> · <a href="https://www.linkedin.com/in/edwardaungphonekhant/">LinkedIn</a> · Singapore</p>
+      <p><a href="mailto:aungphonekhant7715@gmail.com">aungphonekhant7715@gmail.com</a> · <a href="tel:+6583986360">+65 8398 6360</a> · <a href="https://www.linkedin.com/in/edwardaungphonekhant/">LinkedIn</a></p>
       <p><a href="v1/">Poster portfolio (v1)</a></p>
     </section>
   </noscript>
 
-  <script src="main.js"></script>
+  <script src="main.js?v=3"></script>
 </body>
 </html>
